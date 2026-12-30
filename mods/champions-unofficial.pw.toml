@@ -1,0 +1,8 @@
+name = "champions-unofficial"
+filename = "champions-forge-20.1.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VJZc5cJx/versions/GwhzlxlG/champions-forge-20.1.1.6.jar"
+hash-format = "sha512"
+hash = "86d6564096bdb48c82161718d6442d66cfe13fc08a0b0f7e5a0f1c8813d8b963f3df9546a3c906bc6adbab0d9b5becebb3c8e0df4c815485da401692ae2ff3ba"

@@ -1,0 +1,8 @@
+name = "structurify"
+filename = "structurify-forge-2.0.43+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yz7AM2zx/versions/hpTG2pkv/structurify-forge-2.0.43%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "87fbf79faadc95bd9ac9b1e602d1ff4447443d1546daaaedab91c098a902cf93d715af91a1fab3fe16e5dcf40f48340b240f98bf0b677e92ff165b8a254b767a"

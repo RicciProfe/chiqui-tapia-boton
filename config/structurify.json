@@ -1,0 +1,76 @@
+{
+    "config_version":  "2.0.43",
+    "config_datetime":  "2026-12-22_04-02-45",
+    "general":  {
+                    "disable_all_structures":  false,
+                    "prevent_structure_overlap":  true,
+                    "overlap_padding":  0,
+                    "enable_global_spacing_and_separation_modifier":  false,
+                    "global_spacing_and_separation_modifier":  1.0
+                },
+    "structure_namespaces":  [
+                                 {
+                                     "name":  "cataclysm",
+                                     "is_disabled":  false,
+                                     "override_global_distance_from_world_center":  true,
+                                     "distance_from_world_center_mode":  "CIRCLE",
+                                     "enable_min_distance_from_world_center":  true,
+                                     "min_distance_from_world_center":  500,
+                                     "enable_max_distance_from_world_center":  false,
+                                     "max_distance_from_world_center":  0,
+                                     "exclude_from_overlap_prevention":  false,
+                                     "override_global_overlap_padding":  false,
+                                     "overlap_padding":  2,
+                                     "override_global_flatness_check":  false,
+                                     "enable_flatness_check":  false,
+                                     "flatness_check_allow_non_solid_blocks":  false,
+                                     "flatness_check_mode":  "AUTO",
+                                     "flatness_check_max_height_difference":  21,
+                                     "override_global_biome_check":  false,
+                                     "enable_biome_check":  false,
+                                     "biome_check_mode":  "BLACKLIST",
+                                     "biome_check_blacklisted_biomes":  [
+                                                                            "#minecraft:is_river",
+                                                                            "#c:river",
+                                                                            "#minecraft:is_ocean",
+                                                                            "#c:ocean"
+                                                                        ]
+                                 },
+                                 {
+                                     "name":  "dungeons_arise",
+                                     "is_disabled":  false,
+                                     "override_global_distance_from_world_center":  true,
+                                     "distance_from_world_center_mode":  "CIRCLE",
+                                     "enable_min_distance_from_world_center":  true,
+                                     "min_distance_from_world_center":  500,
+                                     "enable_max_distance_from_world_center":  false,
+                                     "max_distance_from_world_center":  0,
+                                     "exclude_from_overlap_prevention":  false,
+                                     "override_global_overlap_padding":  false,
+                                     "overlap_padding":  2,
+                                     "override_global_flatness_check":  false,
+                                     "enable_flatness_check":  false,
+                                     "flatness_check_allow_non_solid_blocks":  false,
+                                     "flatness_check_mode":  "AUTO",
+                                     "flatness_check_max_height_difference":  21,
+                                     "override_global_biome_check":  false,
+                                     "enable_biome_check":  false,
+                                     "biome_check_mode":  "BLACKLIST",
+                                     "biome_check_blacklisted_biomes":  [
+                                                                            "#minecraft:is_river",
+                                                                            "#c:river",
+                                                                            "#minecraft:is_ocean",
+                                                                            "#c:ocean"
+                                                                        ]
+                                 }
+                             ],
+    "structures":  [
+
+                   ],
+    "structure_sets":  [
+
+                       ],
+    "structure_template_pools":  [
+
+                                 ]
+}

@@ -1,0 +1,11 @@
+name = "Chiqui tapia"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f1676fd10b0651f6c050e01d46586a28458669945178a2b855aed635c701ac56"
+
+[versions]
+minecraft = "1.20.1"
+forge = "47.4.29"
