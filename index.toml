@@ -361,6 +361,11 @@ hash = "067b89f23ddaaf8d408585a0421d2393446978911b250785cc4bff761bfda16c"
 metafile = true
 
 [[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "cc5dae72f3856f2ddb5cf9e1650d5e7110e128b5480dc1b8e54c4d89da9be289"
+metafile = true
+
+[[files]]
 file = "config/chimage-client.json"
 hash = "d8b0920cf0cc094e4d488479a0c618306f4c292567b000661539feac9ab7a843"
 preserve = true
